@@ -98,6 +98,15 @@ The marketing attribution and automation space is fragmented across three primar
   - Freemium model with 99% Shopify focus
   - Self-service model enables rapid scaling (30,000+ brands)
 
+#### **Northbeam** - Ecommerce Attribution & MMM
+- **Target Overlap**: Very Low (primarily ecommerce/DTC vs Elly lead-gen focus)
+- **Solution Overlap**: Moderate (attribution + MMM vs Elly’s automation-led lead-gen)
+- **Typical Use Cases**: DTC media mix optimization, cross-channel measurement, incrementality analysis
+- **Key Learnings**:
+  - Ecommerce-centric data model and MMM useful for product sales, less so for lead-gen
+  - Likely demo-led sales and non-public pricing in mid-market/enterprise segments
+  - Differentiation opportunity for Elly: offline conversion streaming and phone-call attribution for lead-gen
+
 ---
 
 ## 🎯 Ad Management & Optimization
